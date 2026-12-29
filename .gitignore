@@ -1,0 +1,16 @@
+# Raw data
+data/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# PyCharm
+.idea/
